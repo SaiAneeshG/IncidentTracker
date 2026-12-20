@@ -5,6 +5,7 @@ What changed for the people who use IncidentDesk: on-call engineers, support and
 ## Unreleased
 
 - Run `incidentdesk --version` to see which version is installed.
+- Pull requests now request review from both tech leads.
 
 ## 1.4.0
 
