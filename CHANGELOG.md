@@ -4,6 +4,7 @@ What changed for the people who use IncidentDesk: on-call engineers, support and
 
 ## Unreleased
 
+- Customer-facing incidents now get the same priority boost outside business hours.
 - Run `incidentdesk --version` to see which version is installed.
 - Pull requests now request review from both tech leads.
 
